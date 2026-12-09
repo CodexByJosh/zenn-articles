@@ -1,5 +1,5 @@
 ---
-title: "Client-Side Media Processing With FFmpeg.wasm and the Web Audio API: An Engineering Walkthrough"
+title: "Client-Side Media Processing With FFmpeg.wasm and Web Audio API"
 emoji: "🔧"
 type: "tech"
 topics: ["ffmpeg", "webassembly", "webaudio", "javascript"]
